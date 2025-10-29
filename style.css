@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+}
+
+.main-header {
+    background-color: #18bc9c;
+    color: white;
+    padding: 120px 20px;
+    height: 100vh;
+}
+
+.main-header .avatar img {
+    height: 50vh;
+    border-radius: 50%;
+    margin-bottom: 24px;
+}
+
+.main-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.main-header p {
+    font-size: 1.1rem;
+}
+
+i {
+    color: white;
+    font-size: 30px;
+    margin: 10px;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px auto;
+}
+
+.divider .line {
+    width: 80px;
+    height: 3px;
+    background-color: white;
+    margin: 0 10px;
+    border-radius: 2px;
+}
+
+.divider .star {
+    font-size: 5vh;
+    color: white;
+}
+
+.navbar {
+    background-color: #222 !important;
+    /* اللون الأسود */
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    /* يوزّع العناصر يمين وشمال */
+    align-items: center;
+    padding: 15px 40px;
+    font-family: Arial, sans-serif;
+}
+
